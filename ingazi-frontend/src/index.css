@@ -1,0 +1,135 @@
+/* Application CSS Configuration Matrix */
+
+body {
+  margin: 0;
+  background-color: #fcfcfc;
+  color: #333333;
+}
+
+.main-wrapper {
+  padding: 40px 15px;
+  max-width: 850px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.portal-header {
+  text-align: center;
+  margin-bottom: 25px;
+  
+}
+
+.portal-header h1 {
+  background-color: #34495e;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 8px;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.portal-header p {
+  color: #666;
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.action-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.search-box {
+  width: 250px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.count-label {
+  background-color: #34495e;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 5px;
+  background-color: #222;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.data-table th {
+  background-color: #34495e;
+  color: #fff;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.data-table td {
+  padding: 12px;
+  color: #ddd;
+  border-bottom: 1px solid #3a3a3a;
+  font-size: 14px;
+}
+
+.row-even {
+  background-color: #2a2a2a;
+}
+
+.row-odd {
+  background-color: #1f1f1f;
+}
+
+.data-table tr:hover {
+  background-color: #3d3d3d;
+}
+
+
+.col-id {
+  font-weight: bold;
+  color: #3498db;
+  width: 40px;
+}
+
+.col-email {
+  color: #1abc9c;
+}
+
+.badge-role {
+  background-color: #e67e22;
+  color: #fff;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 3px;
+  margin-right: 4px;
+  text-transform: uppercase;
+}
+
+
+.msg-loading, .msg-empty {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.msg-error {
+  color: #d9534f;
+  background-color: #f2dede;
+  border: 1px solid #ebccd1;
+  padding: 12px;
+  border-radius: 4px;
+  text-align: center;
+}
